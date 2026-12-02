@@ -1,0 +1,50 @@
+M5 collided 20 / 30 md med 1.018 min 0.793 inf 397 err 4.6e-15 wall 3.4
+cap0.3 collided 0 / 30 md med 1.332 min 1.298 inf 315 err 0.0e+00 wall 3.2
+nodbl collided 10 / 30 md med 1.186 min 0.798 inf 342 err 0.0e+00 wall 3.3
+sym collided 19 / 30 md med 1.050 min 0.823 inf 585 err 0.0e+00 wall 3.2
+oneA collided 11 / 30 md med 1.131 min 0.548 inf 497 err 0.0e+00 wall 3.2
+     seed   cap     md    hit   coll   inf     tc    big  small    A_y    A_s  rad_s    d_s    need    sup      ang
+0   98000   NaN  0.244   True  False  2120  3.387  0.168 -0.036  0.013  0.076  0.829  0.645   2.628  2.949  164.439
+1   98001   NaN  0.178   True  False  2552  4.223  0.936 -0.787  0.011  0.362  2.527  1.259  23.836  2.925  139.012
+2   98002   NaN  0.223   True  False  1728  6.552  0.328 -0.058  0.012  0.089  0.987  0.628   5.764  2.999  151.044
+3   98003   NaN  0.176   True  False  2322  1.255  0.528 -0.362  0.007  0.304  2.173  1.350  13.422  2.899  121.916
+4   98004   NaN  0.174   True  False  2056  0.546  0.633  0.119  0.017  0.216  1.608  1.793  -2.176  2.659   18.349
+5   98005   NaN  0.173   True  False  2213  2.659  0.931 -0.790  0.011  0.334  2.321  1.196  20.690  2.995  153.790
+6   98006   NaN  0.028   True   True  2291  0.257  0.429  0.325  0.023  0.199  1.492  1.557  -0.796  2.999  169.547
+7   98007   NaN  0.196   True  False  2220  5.623  1.028 -0.852  0.023  0.366  2.538  1.221  25.339  2.896  174.582
+8   98008   NaN  0.166   True  False  2628  5.909  0.173 -0.003  0.024  0.095  0.946  0.743   2.891  2.961  167.774
+9   98009   NaN  0.159   True  False  1915  3.295  0.809  0.145  0.006  0.151  1.233  1.382  -1.663  2.790    9.024
+10  98010   NaN  0.216   True  False  1267  3.322  0.948 -0.762  0.010  0.365  2.535  1.240  24.655  2.876  171.326
+11  98011   NaN  0.199   True  False  2575  3.610  0.171 -0.026  0.008  0.106  0.978  0.722   3.777  2.838  176.401
+12  98000  0.24  0.301  False  False  1944    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+13  98001  0.24  0.323  False  False  1522    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+14  98002  0.24  0.122   True   True  1571    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+15  98003  0.24  0.305  False  False  1384    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+16  98004  0.24  0.323  False  False  1455    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+17  98005  0.24  0.322  False  False  1875    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+18  98006  0.24  0.310  False  False  1300    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+19  98007  0.24  0.317  False  False  1707    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+20  98008  0.24  0.332  False  False  1182    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+21  98009  0.24  0.327  False  False  1382    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+22  98010  0.24  0.332  False  False  1593    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+23  98011  0.24  0.202   True  False  1525    NaN    NaN    NaN    NaN    NaN    NaN    NaN     NaN    NaN      NaN
+E8 M5 D=0.0: coll(after t=8) 0/30 md_after med 1.369 p10 1.364 min 1.354; <1.25: 0
+E8 M5 D=0.2: coll(after t=8) 0/30 md_after med 1.338 p10 1.322 min 1.297; <1.25: 0
+E8 M5 D=0.4: coll(after t=8) 0/30 md_after med 1.213 p10 1.175 min 1.169; <1.25: 23
+E8 M5 D=0.6: coll(after t=8) 16/30 md_after med 1.072 p10 1.012 min 0.988; <1.25: 30
+E8 M5 D=0.8: coll(after t=8) 25/30 md_after med 0.985 p10 0.946 min 0.902; <1.25: 30
+E8 M5 D=1.0: coll(after t=8) 25/30 md_after med 0.962 p10 0.913 min 0.872; <1.25: 30
+E8 M5 D=1.5: coll(after t=8) 25/30 md_after med 0.961 p10 0.899 min 0.857; <1.25: 30
+E8 M5cap D=1.0: coll(after t=8) 0/30 md_after med 1.345 p10 1.323 min 1.315; <1.25: 0
+E8 M5cap D=1.5: coll(after t=8) 0/30 md_after med 1.343 p10 1.322 min 1.312; <1.25: 0
+E8 M5A D=1.5: coll(after t=8) 0/30 md_after med 1.349 p10 1.314 min 1.305; <1.25: 0
+E8 M0 D=1.5: coll(after t=8) 0/30 md_after med 1.300 p10 1.300 min 1.300; <1.25: 0
+cap0.6 collided 0 / 30 md med 1.265 min 1.179 inf 329 err 0.0e+00 wall 3.3
+cap0.9 collided 0 / 30 md med 1.176 min 1.081 inf 358 err 0.0e+00 wall 3.2
+cap1.2 collided 14 / 30 md med 1.093 min 0.891 inf 374 err 0.0e+00 wall 3.2
+cap1.5 collided 19 / 30 md med 0.997 min 0.568 inf 380 err 0.0e+00 wall 3.3
+rho1 collided 24 / 30 md med 0.937 min 0.675 inf 775 err 0.0e+00 wall 3.3
+norm collided 16 / 30 md med 1.067 min 0.876 inf 400 err 0.0e+00 wall 3.3
+weighted collided 0 / 30 md med 1.335 min 1.301 inf 394 err 0.0e+00 wall 3.3
+layered collided 0 / 30 md med 1.344 min 1.305 inf 376 err 0.0e+00 wall 3.3
+ALLDONE

@@ -1,0 +1,122 @@
+[
+ {
+  "cell": "amr-rendezvous-N20",
+  "ruler": "body_contact",
+  "M5": 0.99,
+  "split1": 0.98,
+  "w030": 0.73,
+  "weighted": 0.0,
+  "M5A": 0.0,
+  "delta1": 0.26,
+  "f": 0.03846153846153849,
+  "verdict": "weight effect",
+  "p_split1_vs_M5": 1.0,
+  "p_split1_vs_w030": 5.960464477539063e-08,
+  "curve": [
+   0.98,
+   0.73,
+   0.27,
+   0.04,
+   0.0
+  ],
+  "shape_from_split1": "gradual",
+  "largest_rise": -0.04,
+  "monotone": true
+ },
+ {
+  "cell": "amr-lattice-N10",
+  "ruler": "body_contact",
+  "M5": 0.53,
+  "split1": 0.31,
+  "w030": 0.11,
+  "weighted": 0.0,
+  "M5A": 0.0,
+  "delta1": 0.42000000000000004,
+  "f": 0.5238095238095238,
+  "verdict": "both",
+  "p_split1_vs_M5": 4.76837158203125e-07,
+  "p_split1_vs_w030": 1.9073486328125e-06,
+  "curve": [
+   0.31,
+   0.11,
+   0.01,
+   0.0,
+   0.0
+  ],
+  "shape_from_split1": "threshold",
+  "largest_rise": -0.0,
+  "monotone": true
+ },
+ {
+  "cell": "drone-rendezvous-N10",
+  "ruler": "below_083",
+  "M5": 1.0,
+  "split1": 0.99,
+  "w030": 0.96,
+  "weighted": 0.37,
+  "M5A": 0.0,
+  "delta1": 0.040000000000000036,
+  "f": NaN,
+  "verdict": "no first-step drop, not read",
+  "p_split1_vs_M5": 1.0,
+  "p_split1_vs_w030": 0.25,
+  "curve": [
+   0.99,
+   0.96,
+   0.86,
+   0.69,
+   0.37
+  ],
+  "shape_from_split1": "threshold",
+  "largest_rise": -0.030000000000000027,
+  "monotone": true
+ },
+ {
+  "cell": "drone-rendezvous-N20",
+  "ruler": "below_083",
+  "M5": 1.0,
+  "split1": 1.0,
+  "w030": 1.0,
+  "weighted": 0.99,
+  "M5A": 0.16,
+  "delta1": 0.0,
+  "f": NaN,
+  "verdict": "no first-step drop, not read",
+  "p_split1_vs_M5": 1.0,
+  "p_split1_vs_w030": 1.0,
+  "curve": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.99
+  ],
+  "shape_from_split1": "no effect",
+  "largest_rise": -0.0,
+  "monotone": true
+ },
+ {
+  "cell": "drone-lattice-N10",
+  "ruler": "below_083",
+  "M5": 0.99,
+  "split1": 0.97,
+  "w030": 0.98,
+  "weighted": 0.36,
+  "M5A": 0.06,
+  "delta1": 0.010000000000000009,
+  "f": NaN,
+  "verdict": "no first-step drop, not read",
+  "p_split1_vs_M5": 0.5,
+  "p_split1_vs_w030": 1.0,
+  "curve": [
+   0.97,
+   0.98,
+   0.9,
+   0.64,
+   0.36
+  ],
+  "shape_from_split1": "gradual",
+  "largest_rise": 0.010000000000000009,
+  "monotone": true
+ }
+]

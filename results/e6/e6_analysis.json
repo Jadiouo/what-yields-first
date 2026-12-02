@@ -1,0 +1,3635 @@
+{
+ "decision_valid": true,
+ "problems": [],
+ "n_per_cell": 1000,
+ "B": 100000,
+ "boot_seed": 20261024,
+ "items": {
+  "H1a": {
+   "name": "M5+A vs M5, rendezvous 2 cells",
+   "test": "M5A",
+   "comp": "M5",
+   "cells": [
+    "amr-rendezvous",
+    "drone-rendezvous"
+   ],
+   "kind": "less",
+   "theta": -0.3645,
+   "se": 0.00835664906428312,
+   "p_raw": 0.0,
+   "lower95": -0.3782885582994073,
+   "upper95": -0.3506911019577261,
+   "holm_threshold": 0.008333333333333333,
+   "holm_reject": true,
+   "status": "\u901a\u904e",
+   "notes": []
+  },
+  "H1b": {
+   "name": "M5+C vs M5, rendezvous 2 cells",
+   "test": "M5C",
+   "comp": "M5",
+   "cells": [
+    "amr-rendezvous",
+    "drone-rendezvous"
+   ],
+   "kind": "less",
+   "theta": -0.365,
+   "se": 0.008369770191173315,
+   "p_raw": 0.0,
+   "lower95": -0.3787892058401367,
+   "upper95": -0.3511586762032031,
+   "holm_threshold": 0.01,
+   "holm_reject": true,
+   "status": "\u901a\u904e",
+   "notes": []
+  },
+  "H2a": {
+   "name": "M5+A non-inferior to M5, other 6 cells (+1 pp)",
+   "test": "M5A",
+   "comp": "M5",
+   "cells": [
+    "amr-crossing",
+    "amr-swap",
+    "amr-corridors",
+    "drone-crossing",
+    "drone-swap",
+    "drone-corridors"
+   ],
+   "kind": "ni",
+   "theta": -0.005999999999999998,
+   "se": 0.001047981360329594,
+   "p_raw": 0.0,
+   "lower95": -0.00792027586278997,
+   "upper95": -0.004431598661133226,
+   "holm_threshold": 0.0125,
+   "holm_reject": true,
+   "status": "\u901a\u904e\uff08\u975e\u52a3\uff09",
+   "notes": []
+  },
+  "H2b": {
+   "name": "M5+C non-inferior to M5, other 6 cells (+1 pp)",
+   "test": "M5C",
+   "comp": "M5",
+   "cells": [
+    "amr-crossing",
+    "amr-swap",
+    "amr-corridors",
+    "drone-crossing",
+    "drone-swap",
+    "drone-corridors"
+   ],
+   "kind": "ni",
+   "theta": -0.008333333333333331,
+   "se": 0.0012841487167831102,
+   "p_raw": 0.0,
+   "lower95": -0.010613884152914213,
+   "upper95": -0.0063382976703712296,
+   "holm_threshold": 0.016666666666666666,
+   "holm_reject": true,
+   "status": "\u901a\u904e\uff08\u975e\u52a3\uff09",
+   "notes": []
+  },
+  "H3a": {
+   "name": "M5+A vs M0, 8 cells",
+   "test": "M5A",
+   "comp": "M0",
+   "cells": [
+    "amr-crossing",
+    "amr-swap",
+    "amr-corridors",
+    "amr-rendezvous",
+    "drone-crossing",
+    "drone-swap",
+    "drone-corridors",
+    "drone-rendezvous"
+   ],
+   "kind": "less",
+   "theta": -0.184625,
+   "se": 0.004174266717356193,
+   "p_raw": 0.0,
+   "lower95": -0.19155743336884254,
+   "upper95": -0.17784388935818193,
+   "holm_threshold": 0.025,
+   "holm_reject": true,
+   "status": "\u901a\u904e\uff0c\u4f46\u4ee5\u9032\u5ea6\u63db\u5f97",
+   "notes": [
+    "\u9032\u5ea6\u8b77\u6b04\u672a\u904e\uff1aP \u5dee\u4e0b\u754c -0.0676 < -0.05",
+    "\u9010\u683c\u9032\u5ea6\u8b77\u6b04\u88ab\u6a19\u8a18\u7684\u683c\uff08\u63cf\u8ff0\uff0c\u4e0d\u6539\u5224\u5b9a\u898f\u5247\uff09\uff1adrone-crossing\u3001drone-corridors\u3001drone-rendezvous"
+   ]
+  },
+  "H3b": {
+   "name": "M5+C vs M0, 8 cells",
+   "test": "M5C",
+   "comp": "M0",
+   "cells": [
+    "amr-crossing",
+    "amr-swap",
+    "amr-corridors",
+    "amr-rendezvous",
+    "drone-crossing",
+    "drone-swap",
+    "drone-corridors",
+    "drone-rendezvous"
+   ],
+   "kind": "less",
+   "theta": -0.1865,
+   "se": 0.004160081132024355,
+   "p_raw": 0.0,
+   "lower95": -0.19336318177051856,
+   "upper95": -0.17972202262123094,
+   "holm_threshold": 0.05,
+   "holm_reject": true,
+   "status": "\u901a\u904e",
+   "notes": [
+    "\u9010\u683c\u9032\u5ea6\u8b77\u6b04\u88ab\u6a19\u8a18\u7684\u683c\uff08\u63cf\u8ff0\uff0c\u4e0d\u6539\u5224\u5b9a\u898f\u5247\uff09\uff1adrone-crossing\u3001drone-corridors\u3001drone-rendezvous"
+   ]
+  }
+ },
+ "guards": {
+  "M5A": {
+   "theta": -0.06460519787160013,
+   "lower95": -0.06762353467309654,
+   "passed": false,
+   "per_cell": {
+    "amr-crossing": {
+     "n": 752,
+     "insufficient": false,
+     "theta": -0.004982039280092387,
+     "lower95": -0.005276073022450725,
+     "flagged": false
+    },
+    "amr-swap": {
+     "n": 563,
+     "insufficient": false,
+     "theta": -0.008810167318200057,
+     "lower95": -0.010187621335325511,
+     "flagged": false
+    },
+    "amr-corridors": {
+     "n": 756,
+     "insufficient": false,
+     "theta": -0.0038356597588967145,
+     "lower95": -0.004173916232307958,
+     "flagged": false
+    },
+    "amr-rendezvous": {
+     "n": 969,
+     "insufficient": false,
+     "theta": -0.021005326133809232,
+     "lower95": -0.022848709325903924,
+     "flagged": false
+    },
+    "drone-crossing": {
+     "n": 809,
+     "insufficient": false,
+     "theta": -0.0648601314513152,
+     "lower95": -0.06750206345500623,
+     "flagged": true
+    },
+    "drone-swap": {
+     "n": 880,
+     "insufficient": false,
+     "theta": -0.028927619006763772,
+     "lower95": -0.03092218901436599,
+     "flagged": false
+    },
+    "drone-corridors": {
+     "n": 843,
+     "insufficient": false,
+     "theta": -0.05368043500559683,
+     "lower95": -0.055920897776780304,
+     "flagged": true
+    },
+    "drone-rendezvous": {
+     "n": 917,
+     "insufficient": false,
+     "theta": -0.3307402050181268,
+     "lower95": -0.35463434298965213,
+     "flagged": true
+    }
+   },
+   "cells_used": [
+    "amr-crossing",
+    "amr-swap",
+    "amr-corridors",
+    "amr-rendezvous",
+    "drone-crossing",
+    "drone-swap",
+    "drone-corridors",
+    "drone-rendezvous"
+   ],
+   "all_seeds": {
+    "theta": -0.025617947200664015,
+    "lower95": -0.029066238369027213
+   }
+  },
+  "M5C": {
+   "theta": -0.031088942348141413,
+   "lower95": -0.03171226718831079,
+   "passed": true,
+   "per_cell": {
+    "amr-crossing": {
+     "n": 752,
+     "insufficient": false,
+     "theta": -0.004503197780958146,
+     "lower95": -0.004746981444804171,
+     "flagged": false
+    },
+    "amr-swap": {
+     "n": 563,
+     "insufficient": false,
+     "theta": -0.008537932777481272,
+     "lower95": -0.009828425442186213,
+     "flagged": false
+    },
+    "amr-corridors": {
+     "n": 756,
+     "insufficient": false,
+     "theta": -0.003378680940561596,
+     "lower95": -0.0036682919266913185,
+     "flagged": false
+    },
+    "amr-rendezvous": {
+     "n": 969,
+     "insufficient": false,
+     "theta": -0.016798321235422242,
+     "lower95": -0.017663999363095602,
+     "flagged": false
+    },
+    "drone-crossing": {
+     "n": 814,
+     "insufficient": false,
+     "theta": -0.07275806017932906,
+     "lower95": -0.07557595528628702,
+     "flagged": true
+    },
+    "drone-swap": {
+     "n": 882,
+     "insufficient": false,
+     "theta": -0.021434700713061194,
+     "lower95": -0.0237761926829552,
+     "flagged": false
+    },
+    "drone-corridors": {
+     "n": 844,
+     "insufficient": false,
+     "theta": -0.05863506510956917,
+     "lower95": -0.06124255176461593,
+     "flagged": true
+    },
+    "drone-rendezvous": {
+     "n": 918,
+     "insufficient": false,
+     "theta": -0.06266558004874834,
+     "lower95": -0.06438816557210915,
+     "flagged": true
+    }
+   },
+   "cells_used": [
+    "amr-crossing",
+    "amr-swap",
+    "amr-corridors",
+    "amr-rendezvous",
+    "drone-crossing",
+    "drone-swap",
+    "drone-corridors",
+    "drone-rendezvous"
+   ],
+   "all_seeds": {
+    "theta": 0.007849283705582244,
+    "lower95": 0.005928020873295602
+   }
+  }
+ },
+ "sens_problems": [],
+ "descriptive": {
+  "A_vs_C": {
+   "collided": {
+    "theta": 0.001875,
+    "lo90": 0.000911319268134971,
+    "hi90": 0.0030209442659698597,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.008,
+      "comp": 0.002,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.003,
+      "comp": 0.001,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.011,
+      "comp": 0.005,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.001,
+      "comp": 0.0,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": -0.03346723090624626,
+    "lo90": -0.03635857788404428,
+    "hi90": -0.030781815976583964,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.4018409986471213,
+      "comp": 0.40293801494652287,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.7421761941156502,
+      "comp": 0.7410925411272329,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.3854693366257313,
+      "comp": 0.38645765906907514,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.7001430002621537,
+      "comp": 0.7041592846745676,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.6679598555235284,
+      "comp": 0.6575829936499604,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9312226018884757,
+      "comp": 0.9397116679403603,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6453249992635579,
+      "comp": 0.6397365366227011,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.3886997196370392,
+      "comp": 0.6588958551828085,
+      "n": 1000
+     }
+    }
+   },
+   "stall_frac": {
+    "theta": -0.09575807165632695,
+    "lo90": -0.0968989230849548,
+    "hi90": -0.09465215438666817,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.002112548387096725,
+      "comp": 0.005966943548387048,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.003078782258064468,
+      "comp": 0.015699870967741888,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0022589838709676934,
+      "comp": 0.006895645161290274,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.38446119500000003,
+      "comp": 0.53214809,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.014734446111534915,
+      "comp": 0.09735691993795928,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0055867753384125935,
+      "comp": 0.08336784721146398,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.018140887792106878,
+      "comp": 0.09170509226249228,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.07664120208053692,
+      "comp": 0.439938985,
+      "n": 1000
+     }
+    }
+   },
+   "clean": {
+    "theta": 0.0006250000000000144,
+    "lo90": -0.0015510204267273984,
+    "hi90": 0.002800888776475075,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.99,
+      "comp": 0.981,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.945,
+      "comp": 0.949,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "M6A_vs_M5A": {
+   "collided": {
+    "theta": 0.013750000000000002,
+    "lo90": 0.011489410401229548,
+    "hi90": 0.01623939432440198,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.003,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.007,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.001,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.002,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.046,
+      "comp": 0.008,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.018,
+      "comp": 0.003,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.033,
+      "comp": 0.011,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.023,
+      "comp": 0.001,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": 0.050563338814880954,
+    "lo90": 0.04793774257528564,
+    "hi90": 0.05339549233973413,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.4048804411327057,
+      "comp": 0.4018409986471213,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.7447385902851339,
+      "comp": 0.7421761941156502,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.3881410449063961,
+      "comp": 0.3854693366257313,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.7211341962103197,
+      "comp": 0.7001430002621537,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.7054743033017264,
+      "comp": 0.6679598555235284,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9499861794204181,
+      "comp": 0.9312226018884757,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6759830822840981,
+      "comp": 0.6453249992635579,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.6770055789415078,
+      "comp": 0.3886997196370392,
+      "n": 1000
+     }
+    }
+   },
+   "stall_frac": {
+    "theta": 0.09024562607432603,
+    "lo90": 0.08967830584590439,
+    "hi90": 0.0907983086317618,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0021113251410612996,
+      "comp": 0.002112548387096725,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.002941544691534273,
+      "comp": 0.003078782258064468,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0022573067343078118,
+      "comp": 0.0022589838709676934,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.5364430922892558,
+      "comp": 0.38446119500000003,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.02156230592160253,
+      "comp": 0.014734446111534915,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.007613211010754176,
+      "comp": 0.0055867753384125935,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.02605631367341312,
+      "comp": 0.018140887792106878,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.6299947299713994,
+      "comp": 0.07664120208053692,
+      "n": 1000
+     }
+    }
+   },
+   "clean": {
+    "theta": 0.0050000000000000044,
+    "lo90": 0.003128552508251604,
+    "hi90": 0.006947938463451998,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.998,
+      "comp": 0.99,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.977,
+      "comp": 0.945,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "M5M6A_vs_M5A": {
+   "collided": {
+    "theta": 0.014875000000000003,
+    "lo90": 0.012543795718391496,
+    "hi90": 0.01739928052897589,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.003,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.004,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.001,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.001,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.046,
+      "comp": 0.008,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.017,
+      "comp": 0.003,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.033,
+      "comp": 0.011,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.037,
+      "comp": 0.001,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": 0.029737389192250552,
+    "lo90": 0.02711347024802258,
+    "hi90": 0.0325663454730332,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.403949259849898,
+      "comp": 0.4018409986471213,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.743031639168404,
+      "comp": 0.7421761941156502,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.3868996215371167,
+      "comp": 0.3854693366257313,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.701940497533205,
+      "comp": 0.7001430002621537,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.6669951229830611,
+      "comp": 0.6679598555235284,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9460232328568975,
+      "comp": 0.9312226018884757,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6506260791643232,
+      "comp": 0.6453249992635579,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.6012703664083583,
+      "comp": 0.3886997196370392,
+      "n": 1000
+     }
+    }
+   },
+   "stall_frac": {
+    "theta": 0.0010780073258830902,
+    "lo90": 0.0007876131124458899,
+    "hi90": 0.0013558717857585115,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0021218383300021597,
+      "comp": 0.002112548387096725,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0030482426543149035,
+      "comp": 0.003078782258064468,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0023267825407594254,
+      "comp": 0.0022589838709676934,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.3837992752324775,
+      "comp": 0.38446119500000003,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.017208248530148084,
+      "comp": 0.014734446111534915,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.006875316692035643,
+      "comp": 0.0055867753384125935,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.02074044906846375,
+      "comp": 0.018140887792106878,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.07951872639758342,
+      "comp": 0.07664120208053692,
+      "n": 1000
+     }
+    }
+   },
+   "clean": {
+    "theta": 0.0016249999999999876,
+    "lo90": -0.00037274978677264564,
+    "hi90": 0.0036460651556208135,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.994,
+      "comp": 0.99,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.954,
+      "comp": 0.945,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "M0C_vs_M0": {
+   "collided": {
+    "theta": 0.00024999999999997247,
+    "lo90": 1.2639020456189963e-05,
+    "hi90": 0.00042677669529664645,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.248,
+      "comp": 0.248,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.437,
+      "comp": 0.437,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.244,
+      "comp": 0.244,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.031,
+      "comp": 0.031,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.186,
+      "comp": 0.186,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.118,
+      "comp": 0.117,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.155,
+      "comp": 0.155,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.083,
+      "comp": 0.082,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": -3.097410911756526e-05,
+    "lo90": -0.0003185140380031998,
+    "hi90": 5.578446275670117e-05,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.3865360977676145,
+      "comp": 0.3865360977676145,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.6517160096488371,
+      "comp": 0.6517371829215879,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.36471007150747503,
+      "comp": 0.36471007150747503,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.7115131492115557,
+      "comp": 0.7115139753099372,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.6887700675530604,
+      "comp": 0.6887759678691068,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9077851597214137,
+      "comp": 0.9083606711500392,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6490865312163232,
+      "comp": 0.6485756273711378,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.7074154040693524,
+      "comp": 0.7075706896716729,
+      "n": 1000
+     }
+    }
+   },
+   "stall_frac": {
+    "theta": -7.114770854715902e-05,
+    "lo90": -0.0011194778148843566,
+    "hi90": 2.330424809596816e-05,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0022373079473720255,
+      "comp": 0.0022373079473720255,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.003739054154592818,
+      "comp": 0.0037130767417613494,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0023393535413420196,
+      "comp": 0.0023393535413420196,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.7300126116530746,
+      "comp": 0.7300118616530745,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.020739645399800444,
+      "comp": 0.020716489149800447,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.006192031760218399,
+      "comp": 0.006150936916056863,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.02655910791200503,
+      "comp": 0.02658113916200503,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.8971585700629394,
+      "comp": 0.89779669898831,
+      "n": 1000
+     }
+    }
+   },
+   "clean": {
+    "theta": -0.00024999999999997247,
+    "lo90": -0.0004266881963196916,
+    "hi90": -1.247190063084037e-05,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.968,
+      "comp": 0.968,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.914,
+      "comp": 0.916,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "M5A_vs_M5_all8": {
+   "collided": {
+    "theta": -0.095625,
+    "lo90": -0.09927086920686887,
+    "hi90": -0.09194100022368819,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.021,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.004,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.0,
+      "comp": 0.668,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.008,
+      "comp": 0.012,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.003,
+      "comp": 0.005,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.011,
+      "comp": 0.016,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.001,
+      "comp": 0.062,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": 0.007838562066608157,
+    "lo90": 0.0048799388035892545,
+    "hi90": 0.01075251635952944,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.4018409986471213,
+      "comp": 0.4018386009987084,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.7421761941156502,
+      "comp": 0.7361293315764751,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.3854693366257313,
+      "comp": 0.38536775882429963,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.7001430002621537,
+      "comp": 0.6709588178042255,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.6679598555235284,
+      "comp": 0.6676333582235037,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9312226018884757,
+      "comp": 0.9296302956227562,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6453249992635579,
+      "comp": 0.6440748848052675,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.3886997196370392,
+      "comp": 0.36449516157515993,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "M5C_vs_M5_all8": {
+   "collided": {
+    "theta": -0.0975,
+    "lo90": -0.1012981036419169,
+    "hi90": -0.09373113276511812,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.021,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.004,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.0,
+      "comp": 0.668,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.002,
+      "comp": 0.012,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.001,
+      "comp": 0.005,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.005,
+      "comp": 0.016,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.0,
+      "comp": 0.062,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": 0.041305792972854416,
+    "lo90": 0.038462094461179,
+    "hi90": 0.04431922062322823,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.40293801494652287,
+      "comp": 0.4018386009987084,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.7410925411272329,
+      "comp": 0.7361293315764751,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.38645765906907514,
+      "comp": 0.38536775882429963,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.7041592846745676,
+      "comp": 0.6709588178042255,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.6575829936499604,
+      "comp": 0.6676333582235037,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9397116679403603,
+      "comp": 0.9296302956227562,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6397365366227011,
+      "comp": 0.6440748848052675,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.6588958551828085,
+      "comp": 0.36449516157515993,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "M5A_vs_M0": {
+   "collided": {
+    "theta": -0.184625,
+    "lo90": -0.1916013431365974,
+    "hi90": -0.17781857128943995,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.248,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.437,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.244,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.0,
+      "comp": 0.031,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.008,
+      "comp": 0.186,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.003,
+      "comp": 0.117,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.011,
+      "comp": 0.155,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.001,
+      "comp": 0.082,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": -0.025617947200664015,
+    "lo90": -0.029066238369027213,
+    "hi90": -0.0222379464643425,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.4018409986471213,
+      "comp": 0.3865360977676145,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.7421761941156502,
+      "comp": 0.6517371829215879,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.3854693366257313,
+      "comp": 0.36471007150747503,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.7001430002621537,
+      "comp": 0.7115139753099372,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.6679598555235284,
+      "comp": 0.6887759678691068,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9312226018884757,
+      "comp": 0.9083606711500392,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6453249992635579,
+      "comp": 0.6485756273711378,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.3886997196370392,
+      "comp": 0.7075706896716729,
+      "n": 1000
+     }
+    }
+   },
+   "stall_frac": {
+    "theta": -0.14781650540762525,
+    "lo90": -0.14957037821079727,
+    "hi90": -0.14580906891711773,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.002112548387096725,
+      "comp": 0.0022373079473720255,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.003078782258064468,
+      "comp": 0.0037130767417613494,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0022589838709676934,
+      "comp": 0.0023393535413420196,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.38446119500000003,
+      "comp": 0.7300118616530745,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.014734446111534915,
+      "comp": 0.020716489149800447,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0055867753384125935,
+      "comp": 0.006150936916056863,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.018140887792106878,
+      "comp": 0.02658113916200503,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.07664120208053692,
+      "comp": 0.89779669898831,
+      "n": 1000
+     }
+    }
+   },
+   "clean": {
+    "theta": 0.0063750000000000195,
+    "lo90": 0.003879539250649566,
+    "hi90": 0.008968822969746954,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.99,
+      "comp": 0.968,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.945,
+      "comp": 0.916,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "M5C_vs_M0": {
+   "collided": {
+    "theta": -0.1865,
+    "lo90": -0.19344925905415536,
+    "hi90": -0.17971524161876576,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.248,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.437,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.244,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.0,
+      "comp": 0.031,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.002,
+      "comp": 0.186,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.001,
+      "comp": 0.117,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.005,
+      "comp": 0.155,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.0,
+      "comp": 0.082,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": 0.007849283705582244,
+    "lo90": 0.005928020873295602,
+    "hi90": 0.009844946798760204,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.40293801494652287,
+      "comp": 0.3865360977676145,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.7410925411272329,
+      "comp": 0.6517371829215879,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.38645765906907514,
+      "comp": 0.36471007150747503,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.7041592846745676,
+      "comp": 0.7115139753099372,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.6575829936499604,
+      "comp": 0.6887759678691068,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9397116679403603,
+      "comp": 0.9083606711500392,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6397365366227011,
+      "comp": 0.6485756273711378,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.6588958551828085,
+      "comp": 0.7075706896716729,
+      "n": 1000
+     }
+    }
+   },
+   "stall_frac": {
+    "theta": -0.052058433751298316,
+    "lo90": -0.054059981469037725,
+    "hi90": -0.049837791983355424,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.005966943548387048,
+      "comp": 0.0022373079473720255,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.015699870967741888,
+      "comp": 0.0037130767417613494,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.006895645161290274,
+      "comp": 0.0023393535413420196,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.53214809,
+      "comp": 0.7300118616530745,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.09735691993795928,
+      "comp": 0.020716489149800447,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.08336784721146398,
+      "comp": 0.006150936916056863,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.09170509226249228,
+      "comp": 0.02658113916200503,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.439938985,
+      "comp": 0.89779669898831,
+      "n": 1000
+     }
+    }
+   },
+   "clean": {
+    "theta": 0.005750000000000005,
+    "lo90": 0.0030821848594509925,
+    "hi90": 0.00850060125540147,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.981,
+      "comp": 0.968,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.949,
+      "comp": 0.916,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "M5_vs_M0": {
+   "collided": {
+    "theta": -0.089,
+    "lo90": -0.09682058058021084,
+    "hi90": -0.0812773717477085,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.248,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.021,
+      "comp": 0.437,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.004,
+      "comp": 0.244,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.668,
+      "comp": 0.031,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.012,
+      "comp": 0.186,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.005,
+      "comp": 0.117,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.016,
+      "comp": 0.155,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.062,
+      "comp": 0.082,
+      "n": 1000
+     }
+    }
+   },
+   "P": {
+    "theta": -0.03345650926727217,
+    "lo90": -0.037026216182125996,
+    "hi90": -0.029966718712990666,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.4018386009987084,
+      "comp": 0.3865360977676145,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.7361293315764751,
+      "comp": 0.6517371829215879,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.38536775882429963,
+      "comp": 0.36471007150747503,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.6709588178042255,
+      "comp": 0.7115139753099372,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.6676333582235037,
+      "comp": 0.6887759678691068,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.9296302956227562,
+      "comp": 0.9083606711500392,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.6440748848052675,
+      "comp": 0.6485756273711378,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.36449516157515993,
+      "comp": 0.7075706896716729,
+      "n": 1000
+     }
+    }
+   },
+   "stall_frac": {
+    "theta": -0.1585116377825797,
+    "lo90": -0.16037920322136778,
+    "hi90": -0.15644383887663507,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.002112548387096725,
+      "comp": 0.0022373079473720255,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.003130366894691769,
+      "comp": 0.0037130767417613494,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.002274364403894583,
+      "comp": 0.0023393535413420196,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.3032584200866655,
+      "comp": 0.7300118616530745,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.014621158839188308,
+      "comp": 0.020716489149800447,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.005473511228491796,
+      "comp": 0.006150936916056863,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.01808268036880572,
+      "comp": 0.02658113916200503,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.07250071163024958,
+      "comp": 0.89779669898831,
+      "n": 1000
+     }
+    }
+   },
+   "clean": {
+    "theta": -0.08487499999999998,
+    "lo90": -0.08913846690277832,
+    "hi90": -0.08055717133751795,
+    "per_cell": {
+     "amr-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "amr-rendezvous": {
+      "test": 0.326,
+      "comp": 0.968,
+      "n": 1000
+     },
+     "drone-crossing": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-swap": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-corridors": {
+      "test": 0.0,
+      "comp": 0.0,
+      "n": 1000
+     },
+     "drone-rendezvous": {
+      "test": 0.879,
+      "comp": 0.916,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "hard_seeds": {
+   "M0": {
+    "per_cell": {
+     "amr-corridors": {
+      "n": 244,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.0030237255131681275,
+      "P": 0.28313137936337546
+     },
+     "amr-crossing": {
+      "n": 248,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.0026555406306625787,
+      "P": 0.31728873431554966
+     },
+     "amr-rendezvous": {
+      "n": 31,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.03440166622821179,
+      "P": 0.4151603431009221
+     },
+     "amr-swap": {
+      "n": 437,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.0040938125780322345,
+      "P": 0.5192179686040641
+     },
+     "drone-corridors": {
+      "n": 155,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.010830333303258251,
+      "P": 0.3353341780968542
+     },
+     "drone-crossing": {
+      "n": 186,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.009033711826884132,
+      "P": 0.462817360648956
+     },
+     "drone-rendezvous": {
+      "n": 82,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.07913547546719518,
+      "P": 0.5535158043032933
+     },
+     "drone-swap": {
+      "n": 117,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.011601757829545837,
+      "P": 0.4738456919544328
+     }
+    },
+    "pooled": {
+     "clean": 0.0,
+     "collided": 1.0,
+     "stall_frac": 0.019347002922119765,
+     "P": 0.42003893254843094
+    },
+    "n_cells": 8
+   },
+   "M0C": {
+    "per_cell": {
+     "amr-corridors": {
+      "n": 244,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.0030237255131681275,
+      "P": 0.28313137936337546
+     },
+     "amr-crossing": {
+      "n": 248,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.0026555406306625787,
+      "P": 0.31728873431554966
+     },
+     "amr-rendezvous": {
+      "n": 31,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.03440166622821179,
+      "P": 0.4151603431009221
+     },
+     "amr-swap": {
+      "n": 437,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.004107232508479975,
+      "P": 0.5192154913965443
+     },
+     "drone-corridors": {
+      "n": 155,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.010830333303258251,
+      "P": 0.3353341780968542
+     },
+     "drone-crossing": {
+      "n": 186,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.009033711826884132,
+      "P": 0.462817360648956
+     },
+     "drone-rendezvous": {
+      "n": 82,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.07918899303866121,
+      "P": 0.5534900699706046
+     },
+     "drone-swap": {
+      "n": 117,
+      "clean": 0.0,
+      "collided": 1.0,
+      "stall_frac": 0.011708834356602832,
+      "P": 0.47373352246277933
+     }
+    },
+    "pooled": {
+     "clean": 0.0,
+     "collided": 1.0,
+     "stall_frac": 0.01936875467574111,
+     "P": 0.4200213849194482
+    },
+    "n_cells": 8
+   },
+   "M5": {
+    "per_cell": {
+     "amr-corridors": {
+      "n": 244,
+      "clean": 0.0,
+      "collided": 0.012295081967213115,
+      "stall_frac": 0.002399221030969628,
+      "P": 0.3797882384450685
+     },
+     "amr-crossing": {
+      "n": 248,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.002079702133194539,
+      "P": 0.3941075574956462
+     },
+     "amr-rendezvous": {
+      "n": 31,
+      "clean": 0.3870967741935484,
+      "collided": 0.6129032258064516,
+      "stall_frac": 0.2361766285683963,
+      "P": 0.6470336634792239
+     },
+     "amr-swap": {
+      "n": 437,
+      "clean": 0.0,
+      "collided": 0.02745995423340961,
+      "stall_frac": 0.003022434136385928,
+      "P": 0.7291202492131843
+     },
+     "drone-corridors": {
+      "n": 155,
+      "clean": 0.0,
+      "collided": 0.05806451612903226,
+      "stall_frac": 0.013704877226079467,
+      "P": 0.6081956209646188
+     },
+     "drone-crossing": {
+      "n": 186,
+      "clean": 0.0,
+      "collided": 0.026881720430107527,
+      "stall_frac": 0.012188451612037316,
+      "P": 0.6376012119973818
+     },
+     "drone-rendezvous": {
+      "n": 82,
+      "clean": 0.8170731707317073,
+      "collided": 0.07317073170731707,
+      "stall_frac": 0.07289470447896913,
+      "P": 0.3650799824438813
+     },
+     "drone-swap": {
+      "n": 117,
+      "clean": 0.0,
+      "collided": 0.008547008547008548,
+      "stall_frac": 0.006492161371237459,
+      "P": 0.8978165668823135
+     }
+    },
+    "pooled": {
+     "clean": 0.15052124311565696,
+     "collided": 0.10241527985256746,
+     "stall_frac": 0.043619772569658724,
+     "P": 0.5823428863651647
+    },
+    "n_cells": 8
+   },
+   "M5A": {
+    "per_cell": {
+     "amr-corridors": {
+      "n": 244,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.0023853450555261276,
+      "P": 0.3800945920518264
+     },
+     "amr-crossing": {
+      "n": 248,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.002079702133194539,
+      "P": 0.39410887309835696
+     },
+     "amr-rendezvous": {
+      "n": 31,
+      "clean": 0.967741935483871,
+      "collided": 0.0,
+      "stall_frac": 0.3697256451612903,
+      "P": 0.7049405358711682
+     },
+     "amr-swap": {
+      "n": 437,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.002962685465416648,
+      "P": 0.737522626256716
+     },
+     "drone-corridors": {
+      "n": 155,
+      "clean": 0.0,
+      "collided": 0.05806451612903226,
+      "stall_frac": 0.013545404253072798,
+      "P": 0.6097222681691753
+     },
+     "drone-crossing": {
+      "n": 186,
+      "clean": 0.0,
+      "collided": 0.016129032258064516,
+      "stall_frac": 0.012203619719128948,
+      "P": 0.6374484068115911
+     },
+     "drone-rendezvous": {
+      "n": 82,
+      "clean": 0.8414634146341463,
+      "collided": 0.0,
+      "stall_frac": 0.07903957317073171,
+      "P": 0.37285825730271893
+     },
+     "drone-swap": {
+      "n": 117,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.0064025106837606845,
+      "P": 0.9049340655672501
+     }
+    },
+    "pooled": {
+     "clean": 0.22615066876475215,
+     "collided": 0.009274193548387096,
+     "stall_frac": 0.06104306070526522,
+     "P": 0.5927037031411004
+    },
+    "n_cells": 8
+   },
+   "M5C": {
+    "per_cell": {
+     "amr-corridors": {
+      "n": 244,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.013579190904283398,
+      "P": 0.38272920867757443
+     },
+     "amr-crossing": {
+      "n": 248,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.012242260665972896,
+      "P": 0.3970803549211502
+     },
+     "amr-rendezvous": {
+      "n": 31,
+      "clean": 0.967741935483871,
+      "collided": 0.0,
+      "stall_frac": 0.5259822580645163,
+      "P": 0.7029952670284852
+     },
+     "amr-swap": {
+      "n": 437,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.02239680372038085,
+      "P": 0.7346921433394575
+     },
+     "drone-corridors": {
+      "n": 155,
+      "clean": 0.0,
+      "collided": 0.025806451612903226,
+      "stall_frac": 0.1552453764316298,
+      "P": 0.598876506496168
+     },
+     "drone-crossing": {
+      "n": 186,
+      "clean": 0.0,
+      "collided": 0.010752688172043012,
+      "stall_frac": 0.1710427483223617,
+      "P": 0.6135275045566297
+     },
+     "drone-rendezvous": {
+      "n": 82,
+      "clean": 0.9390243902439024,
+      "collided": 0.0,
+      "stall_frac": 0.4542981097560977,
+      "P": 0.6614690725458099
+     },
+     "drone-swap": {
+      "n": 117,
+      "clean": 0.0,
+      "collided": 0.0,
+      "stall_frac": 0.18214930555555556,
+      "P": 0.9086171564448915
+     }
+    },
+    "pooled": {
+     "clean": 0.23834579071597167,
+     "collided": 0.00456989247311828,
+     "stall_frac": 0.1921170066775998,
+     "P": 0.6249984017512707
+    },
+    "n_cells": 8
+   },
+   "M6A": {
+    "per_cell": {
+     "amr-corridors": {
+      "n": 244,
+      "clean": 0.0,
+      "collided": 0.004098360655737705,
+      "stall_frac": 0.0025089911109919738,
+      "P": 0.3832373500274107
+     },
+     "amr-crossing": {
+      "n": 248,
+      "clean": 0.0,
+      "collided": 0.012096774193548387,
+      "stall_frac": 0.0020785092836760415,
+      "P": 0.39761663145732334
+     },
+     "amr-rendezvous": {
+      "n": 31,
+      "clean": 1.0,
+      "collided": 0.0,
+      "stall_frac": 0.5261974193548388,
+      "P": 0.7202578632110668
+     },
+     "amr-swap": {
+      "n": 437,
+      "clean": 0.0,
+      "collided": 0.016018306636155607,
+      "stall_frac": 0.002842262894926056,
+      "P": 0.7387204845493085
+     },
+     "drone-corridors": {
+      "n": 155,
+      "clean": 0.0,
+      "collided": 0.14838709677419354,
+      "stall_frac": 0.023434121197862937,
+      "P": 0.6114394105640648
+     },
+     "drone-crossing": {
+      "n": 186,
+      "clean": 0.0,
+      "collided": 0.20430107526881722,
+      "stall_frac": 0.019262304200569434,
+      "P": 0.6355934238797784
+     },
+     "drone-rendezvous": {
+      "n": 82,
+      "clean": 0.975609756097561,
+      "collided": 0.024390243902439025,
+      "stall_frac": 0.6241423175945713,
+      "P": 0.6840026863190699
+     },
+     "drone-swap": {
+      "n": 117,
+      "clean": 0.0,
+      "collided": 0.06837606837606838,
+      "stall_frac": 0.012708762042652264,
+      "P": 0.9122431450534487
+     }
+    },
+    "pooled": {
+     "clean": 0.24695121951219512,
+     "collided": 0.05970849072586998,
+     "stall_frac": 0.1516468359600111,
+     "P": 0.6353888743826839
+    },
+    "n_cells": 8
+   },
+   "M5M6A": {
+    "per_cell": {
+     "amr-corridors": {
+      "n": 244,
+      "clean": 0.0,
+      "collided": 0.004098360655737705,
+      "stall_frac": 0.002672264511309267,
+      "P": 0.3816328283500983
+     },
+     "amr-crossing": {
+      "n": 248,
+      "clean": 0.0,
+      "collided": 0.012096774193548387,
+      "stall_frac": 0.0020785624648891896,
+      "P": 0.39704990187584405
+     },
+     "amr-rendezvous": {
+      "n": 31,
+      "clean": 1.0,
+      "collided": 0.0,
+      "stall_frac": 0.37479483870967745,
+      "P": 0.707308353855043
+     },
+     "amr-swap": {
+      "n": 437,
+      "clean": 0.0,
+      "collided": 0.009153318077803204,
+      "stall_frac": 0.0029561173901057687,
+      "P": 0.7374905905220566
+     },
+     "drone-corridors": {
+      "n": 155,
+      "clean": 0.0,
+      "collided": 0.1870967741935484,
+      "stall_frac": 0.01750020220617032,
+      "P": 0.5829272735375132
+     },
+     "drone-crossing": {
+      "n": 186,
+      "clean": 0.0,
+      "collided": 0.20430107526881722,
+      "stall_frac": 0.016456096159338962,
+      "P": 0.6007574352449134
+     },
+     "drone-rendezvous": {
+      "n": 82,
+      "clean": 0.975609756097561,
+      "collided": 0.024390243902439025,
+      "stall_frac": 0.080465590014021,
+      "P": 0.6141770867940202
+     },
+     "drone-swap": {
+      "n": 117,
+      "clean": 0.0,
+      "collided": 0.05982905982905983,
+      "stall_frac": 0.010792837822113705,
+      "P": 0.9076603196610405
+     }
+    },
+    "pooled": {
+     "clean": 0.24695121951219512,
+     "collided": 0.06262070076511922,
+     "stall_frac": 0.06346456365970321,
+     "P": 0.6161254737300661
+    },
+    "n_cells": 8
+   }
+  },
+  "h2_cells": {
+   "M5A": {
+    "amr-crossing": {
+     "theta": 0.0,
+     "upper95": 0.0
+    },
+    "amr-swap": {
+     "theta": -0.021,
+     "upper95": -0.01416430988653003
+    },
+    "amr-corridors": {
+     "theta": -0.004,
+     "upper95": -0.0017287900855237842
+    },
+    "drone-crossing": {
+     "theta": -0.004,
+     "upper95": -0.0005265987664780035
+    },
+    "drone-swap": {
+     "theta": -0.002,
+     "upper95": -9.977520504634175e-05
+    },
+    "drone-corridors": {
+     "theta": -0.005000000000000001,
+     "upper95": -0.0014626827225006516
+    }
+   },
+   "M5C": {
+    "amr-crossing": {
+     "theta": 0.0,
+     "upper95": 0.0
+    },
+    "amr-swap": {
+     "theta": -0.021,
+     "upper95": -0.01416430988653003
+    },
+    "amr-corridors": {
+     "theta": -0.004,
+     "upper95": -0.0017287900855237842
+    },
+    "drone-crossing": {
+     "theta": -0.01,
+     "upper95": -0.004523698990295721
+    },
+    "drone-swap": {
+     "theta": -0.004,
+     "upper95": -0.001165876138113222
+    },
+    "drone-corridors": {
+     "theta": -0.011,
+     "upper95": -0.004822939920087035
+    }
+   }
+  },
+  "layered": {
+   "M5A": {
+    "n_infeasible": 2934522,
+    "n_layer_slack": 21,
+    "share": 7.156191025318604e-06,
+    "runs_with_layer_slack": 7,
+    "n_runs": 8000,
+    "per_cell": {
+     "amr-corridors": 0,
+     "amr-crossing": 0,
+     "amr-rendezvous": 0,
+     "amr-swap": 0,
+     "drone-corridors": 2,
+     "drone-crossing": 10,
+     "drone-rendezvous": 4,
+     "drone-swap": 5
+    }
+   },
+   "M6A": {
+    "n_infeasible": 1475605,
+    "n_layer_slack": 2539,
+    "share": 0.0017206501739964286,
+    "runs_with_layer_slack": 623,
+    "n_runs": 8000,
+    "per_cell": {
+     "amr-corridors": 0,
+     "amr-crossing": 9,
+     "amr-rendezvous": 104,
+     "amr-swap": 8,
+     "drone-corridors": 328,
+     "drone-crossing": 357,
+     "drone-rendezvous": 1684,
+     "drone-swap": 49
+    }
+   },
+   "M5M6A": {
+    "n_infeasible": 2535043,
+    "n_layer_slack": 232,
+    "share": 9.151718531007166e-05,
+    "runs_with_layer_slack": 72,
+    "n_runs": 8000,
+    "per_cell": {
+     "amr-corridors": 0,
+     "amr-crossing": 11,
+     "amr-rendezvous": 0,
+     "amr-swap": 0,
+     "drone-corridors": 35,
+     "drone-crossing": 51,
+     "drone-rendezvous": 104,
+     "drone-swap": 31
+    }
+   }
+  },
+  "infeasible_rate": {
+   "M0": {
+    "amr-corridors": 0.00013911290322580645,
+    "amr-crossing": 0.00017338709677419356,
+    "amr-rendezvous": 0.00050425,
+    "amr-swap": 0.00036169354838709675,
+    "drone-corridors": 0.0004475,
+    "drone-crossing": 0.0002325,
+    "drone-rendezvous": 0.1197243,
+    "drone-swap": 0.00010125
+   },
+   "M0C": {
+    "amr-corridors": 0.003203225806451613,
+    "amr-crossing": 0.0030879032258064516,
+    "amr-rendezvous": 0.001031,
+    "amr-swap": 0.007003225806451613,
+    "drone-corridors": 0.00484625,
+    "drone-crossing": 0.00458,
+    "drone-rendezvous": 0.0589603,
+    "drone-swap": 0.00486
+   },
+   "M5": {
+    "amr-corridors": 0.004612096774193548,
+    "amr-crossing": 0.003813306451612903,
+    "amr-rendezvous": 0.12075475,
+    "amr-swap": 0.011912096774193548,
+    "drone-corridors": 0.048321875,
+    "drone-crossing": 0.05399625,
+    "drone-rendezvous": 0.2155847,
+    "drone-swap": 0.04607625
+   },
+   "M5A": {
+    "amr-corridors": 0.004611290322580645,
+    "amr-crossing": 0.003813306451612903,
+    "amr-rendezvous": 0.1177925,
+    "amr-swap": 0.011912096774193548,
+    "drone-corridors": 0.048608125,
+    "drone-crossing": 0.05411125,
+    "drone-rendezvous": 0.2174231,
+    "drone-swap": 0.046459375
+   },
+   "M5C": {
+    "amr-corridors": 0.004740322580645161,
+    "amr-crossing": 0.003882258064516129,
+    "amr-rendezvous": 0.14642475,
+    "amr-swap": 0.012625,
+    "drone-corridors": 0.07466875,
+    "drone-crossing": 0.084705,
+    "drone-rendezvous": 0.3606155,
+    "drone-swap": 0.079904375
+   },
+   "M5M6A": {
+    "amr-corridors": 0.0035971774193548386,
+    "amr-crossing": 0.0031016129032258063,
+    "amr-rendezvous": 0.11699125,
+    "amr-swap": 0.010760483870967742,
+    "drone-corridors": 0.0183025,
+    "drone-crossing": 0.0231825,
+    "drone-rendezvous": 0.193598,
+    "drone-swap": 0.013389375
+   },
+   "M6A": {
+    "amr-corridors": 0.003943548387096775,
+    "amr-crossing": 0.0034318548387096775,
+    "amr-rendezvous": 0.06592275,
+    "amr-swap": 0.011794354838709678,
+    "drone-corridors": 0.016611875,
+    "drone-crossing": 0.01992375,
+    "drone-rendezvous": 0.1089116,
+    "drone-swap": 0.0105
+   }
+  },
+  "collision_rate": {
+   "M0": {
+    "amr-corridors": 0.244,
+    "amr-crossing": 0.248,
+    "amr-rendezvous": 0.031,
+    "amr-swap": 0.437,
+    "drone-corridors": 0.155,
+    "drone-crossing": 0.186,
+    "drone-rendezvous": 0.082,
+    "drone-swap": 0.117
+   },
+   "M0C": {
+    "amr-corridors": 0.244,
+    "amr-crossing": 0.248,
+    "amr-rendezvous": 0.031,
+    "amr-swap": 0.437,
+    "drone-corridors": 0.155,
+    "drone-crossing": 0.186,
+    "drone-rendezvous": 0.083,
+    "drone-swap": 0.118
+   },
+   "M5": {
+    "amr-corridors": 0.004,
+    "amr-crossing": 0.0,
+    "amr-rendezvous": 0.668,
+    "amr-swap": 0.021,
+    "drone-corridors": 0.016,
+    "drone-crossing": 0.012,
+    "drone-rendezvous": 0.062,
+    "drone-swap": 0.005
+   },
+   "M5A": {
+    "amr-corridors": 0.0,
+    "amr-crossing": 0.0,
+    "amr-rendezvous": 0.0,
+    "amr-swap": 0.0,
+    "drone-corridors": 0.011,
+    "drone-crossing": 0.008,
+    "drone-rendezvous": 0.001,
+    "drone-swap": 0.003
+   },
+   "M5C": {
+    "amr-corridors": 0.0,
+    "amr-crossing": 0.0,
+    "amr-rendezvous": 0.0,
+    "amr-swap": 0.0,
+    "drone-corridors": 0.005,
+    "drone-crossing": 0.002,
+    "drone-rendezvous": 0.0,
+    "drone-swap": 0.001
+   },
+   "M5M6A": {
+    "amr-corridors": 0.001,
+    "amr-crossing": 0.003,
+    "amr-rendezvous": 0.001,
+    "amr-swap": 0.004,
+    "drone-corridors": 0.033,
+    "drone-crossing": 0.046,
+    "drone-rendezvous": 0.037,
+    "drone-swap": 0.017
+   },
+   "M6A": {
+    "amr-corridors": 0.001,
+    "amr-crossing": 0.003,
+    "amr-rendezvous": 0.002,
+    "amr-swap": 0.007,
+    "drone-corridors": 0.033,
+    "drone-crossing": 0.046,
+    "drone-rendezvous": 0.023,
+    "drone-swap": 0.018
+   }
+  },
+  "progress": {
+   "M0": {
+    "amr-corridors": 0.3647100715074751,
+    "amr-crossing": 0.3865360977676145,
+    "amr-rendezvous": 0.7115139753099372,
+    "amr-swap": 0.651737182921588,
+    "drone-corridors": 0.6485756273711378,
+    "drone-crossing": 0.6887759678691068,
+    "drone-rendezvous": 0.707570689671673,
+    "drone-swap": 0.9083606711500392
+   },
+   "M0C": {
+    "amr-corridors": 0.3647100715074751,
+    "amr-crossing": 0.3865360977676145,
+    "amr-rendezvous": 0.7115131492115557,
+    "amr-swap": 0.6517160096488372,
+    "drone-corridors": 0.6490865312163231,
+    "drone-crossing": 0.6887700675530604,
+    "drone-rendezvous": 0.7074154040693524,
+    "drone-swap": 0.9077851597214137
+   },
+   "M5": {
+    "amr-corridors": 0.38536775882429963,
+    "amr-crossing": 0.40183860099870833,
+    "amr-rendezvous": 0.6709588178042256,
+    "amr-swap": 0.7361293315764751,
+    "drone-corridors": 0.6440748848052675,
+    "drone-crossing": 0.6676333582235037,
+    "drone-rendezvous": 0.36449516157515993,
+    "drone-swap": 0.9296302956227562
+   },
+   "M5A": {
+    "amr-corridors": 0.3854693366257313,
+    "amr-crossing": 0.40184099864712125,
+    "amr-rendezvous": 0.7001430002621537,
+    "amr-swap": 0.7421761941156502,
+    "drone-corridors": 0.6453249992635578,
+    "drone-crossing": 0.6679598555235284,
+    "drone-rendezvous": 0.38869971963703914,
+    "drone-swap": 0.9312226018884758
+   },
+   "M5C": {
+    "amr-corridors": 0.38645765906907514,
+    "amr-crossing": 0.40293801494652287,
+    "amr-rendezvous": 0.7041592846745677,
+    "amr-swap": 0.7410925411272329,
+    "drone-corridors": 0.6397365366227011,
+    "drone-crossing": 0.6575829936499603,
+    "drone-rendezvous": 0.6588958551828084,
+    "drone-swap": 0.9397116679403603
+   },
+   "M5M6A": {
+    "amr-corridors": 0.3868996215371167,
+    "amr-crossing": 0.40394925984989805,
+    "amr-rendezvous": 0.7019404975332049,
+    "amr-swap": 0.743031639168404,
+    "drone-corridors": 0.6506260791643232,
+    "drone-crossing": 0.666995122983061,
+    "drone-rendezvous": 0.6012703664083584,
+    "drone-swap": 0.9460232328568975
+   },
+   "M6A": {
+    "amr-corridors": 0.3881410449063961,
+    "amr-crossing": 0.4048804411327057,
+    "amr-rendezvous": 0.7211341962103197,
+    "amr-swap": 0.7447385902851339,
+    "drone-corridors": 0.6759830822840981,
+    "drone-crossing": 0.7054743033017264,
+    "drone-rendezvous": 0.6770055789415078,
+    "drone-swap": 0.9499861794204181
+   }
+  },
+  "sens": {
+   "dur1000": {
+    "M5A_vs_M5": {
+     "collided": {
+      "theta": -0.1225,
+      "lo90": -0.13235286643786223,
+      "hi90": -0.11283905700698836,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.0,
+        "comp": 0.01,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0,
+        "comp": 0.155,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0,
+        "comp": 0.055,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.0,
+        "comp": 0.75,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.065,
+        "comp": 0.065,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.03,
+        "comp": 0.02,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.02,
+        "comp": 0.02,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.01,
+        "comp": 0.03,
+        "n": 200
+       }
+      }
+     },
+     "P": {
+      "theta": 0.036142795756930135,
+      "lo90": 0.02529774820011471,
+      "hi90": 0.049180388231157605,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.39323008273404186,
+        "comp": 0.3930158412860561,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.721420765154192,
+        "comp": 0.6897394354644362,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.3782024307078591,
+        "comp": 0.37557044499819425,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.6489910350052875,
+        "comp": 0.6264406330464602,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.667844947584307,
+        "comp": 0.66617449376257,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.9217217226871215,
+        "comp": 0.9228746320524321,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.6576026299733359,
+        "comp": 0.656865772288315,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.2548691564830446,
+        "comp": 0.024059151375284315,
+        "n": 200
+       }
+      }
+     }
+    },
+    "M5C_vs_M5": {
+     "collided": {
+      "theta": -0.133125,
+      "lo90": -0.14404505062112208,
+      "hi90": -0.12270577413010572,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.0,
+        "comp": 0.01,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0,
+        "comp": 0.155,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0,
+        "comp": 0.055,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.0,
+        "comp": 0.75,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.02,
+        "comp": 0.065,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.01,
+        "comp": 0.02,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.005,
+        "comp": 0.02,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.005,
+        "comp": 0.03,
+        "n": 200
+       }
+      }
+     },
+     "P": {
+      "theta": 0.08924401063652077,
+      "lo90": 0.07636049195036926,
+      "hi90": 0.10457385538526529,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.39627905582980505,
+        "comp": 0.3930158412860561,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.7266803644850747,
+        "comp": 0.6897394354644362,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.3803193460428418,
+        "comp": 0.37557044499819425,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.7040692170051807,
+        "comp": 0.6264406330464602,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.6539513328600512,
+        "comp": 0.66617449376257,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.9079289959760716,
+        "comp": 0.9228746320524321,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.6408990901067759,
+        "comp": 0.656865772288315,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.6585650870601129,
+        "comp": 0.024059151375284315,
+        "n": 200
+       }
+      }
+     }
+    },
+    "M5A_vs_M0": {
+     "collided": {
+      "theta": -0.15812500000000002,
+      "lo90": -0.17351694492506078,
+      "hi90": -0.14354834069568354,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.0,
+        "comp": 0.18,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0,
+        "comp": 0.405,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0,
+        "comp": 0.175,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.0,
+        "comp": 0.095,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.065,
+        "comp": 0.165,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.03,
+        "comp": 0.13,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.02,
+        "comp": 0.11,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.01,
+        "comp": 0.13,
+        "n": 200
+       }
+      }
+     },
+     "P": {
+      "theta": -0.05190931099630136,
+      "lo90": -0.06361933227102808,
+      "hi90": -0.041870590669007,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.39323008273404186,
+        "comp": 0.39114501729806805,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.721420765154192,
+        "comp": 0.6483903972797584,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.3782024307078591,
+        "comp": 0.372633366039949,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.6489910350052875,
+        "comp": 0.6951233603756822,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.667844947584307,
+        "comp": 0.6874659116524393,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.9217217226871215,
+        "comp": 0.9006511963770768,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.6576026299733359,
+        "comp": 0.6659082409184671,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.2548691564830446,
+        "comp": 0.6978397683581591,
+        "n": 200
+       }
+      }
+     }
+    },
+    "M5A_vs_M5C": {
+     "collided": {
+      "theta": 0.010624999999999999,
+      "lo90": 0.0055044719425301255,
+      "hi90": 0.016525378970830614,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.065,
+        "comp": 0.02,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.03,
+        "comp": 0.01,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.02,
+        "comp": 0.005,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.01,
+        "comp": 0.005,
+        "n": 200
+       }
+      }
+     },
+     "P": {
+      "theta": -0.05310121487959063,
+      "lo90": -0.06406281222880322,
+      "hi90": -0.044110383617103135,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.39323008273404186,
+        "comp": 0.39627905582980505,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.721420765154192,
+        "comp": 0.7266803644850747,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.3782024307078591,
+        "comp": 0.3803193460428418,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.6489910350052875,
+        "comp": 0.7040692170051807,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.667844947584307,
+        "comp": 0.6539513328600512,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.9217217226871215,
+        "comp": 0.9079289959760716,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.6576026299733359,
+        "comp": 0.6408990901067759,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.2548691564830446,
+        "comp": 0.6585650870601129,
+        "n": 200
+       }
+      }
+     },
+     "stall_frac": {
+      "theta": -0.1102952241052836,
+      "lo90": -0.11448982149607453,
+      "hi90": -0.10638320738605758,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.002099153225806406,
+        "comp": 0.021138104838709638,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.004136854838709625,
+        "comp": 0.04138810483870963,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0021818951612902755,
+        "comp": 0.021881169354838664,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.38421780000000005,
+        "comp": 0.574501225,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.01532619119436697,
+        "comp": 0.10338351275384863,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.005247425967433121,
+        "comp": 0.11095521048761407,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.020146604369414945,
+        "comp": 0.09417188037310867,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.10235774885536764,
+        "comp": 0.4506562588078292,
+        "n": 200
+       }
+      }
+     }
+    },
+    "collision_rate": {
+     "M0": {
+      "amr-corridors": 0.175,
+      "amr-crossing": 0.18,
+      "amr-rendezvous": 0.095,
+      "amr-swap": 0.405,
+      "drone-corridors": 0.11,
+      "drone-crossing": 0.165,
+      "drone-rendezvous": 0.13,
+      "drone-swap": 0.13
+     },
+     "M0C": {
+      "amr-corridors": 0.175,
+      "amr-crossing": 0.18,
+      "amr-rendezvous": 0.095,
+      "amr-swap": 0.405,
+      "drone-corridors": 0.11,
+      "drone-crossing": 0.165,
+      "drone-rendezvous": 0.13,
+      "drone-swap": 0.13
+     },
+     "M5": {
+      "amr-corridors": 0.055,
+      "amr-crossing": 0.01,
+      "amr-rendezvous": 0.75,
+      "amr-swap": 0.155,
+      "drone-corridors": 0.02,
+      "drone-crossing": 0.065,
+      "drone-rendezvous": 0.03,
+      "drone-swap": 0.02
+     },
+     "M5A": {
+      "amr-corridors": 0.0,
+      "amr-crossing": 0.0,
+      "amr-rendezvous": 0.0,
+      "amr-swap": 0.0,
+      "drone-corridors": 0.02,
+      "drone-crossing": 0.065,
+      "drone-rendezvous": 0.01,
+      "drone-swap": 0.03
+     },
+     "M5C": {
+      "amr-corridors": 0.0,
+      "amr-crossing": 0.0,
+      "amr-rendezvous": 0.0,
+      "amr-swap": 0.0,
+      "drone-corridors": 0.005,
+      "drone-crossing": 0.02,
+      "drone-rendezvous": 0.005,
+      "drone-swap": 0.01
+     },
+     "M5M6A": {
+      "amr-corridors": 0.03,
+      "amr-crossing": 0.035,
+      "amr-rendezvous": 0.02,
+      "amr-swap": 0.065,
+      "drone-corridors": 0.065,
+      "drone-crossing": 0.095,
+      "drone-rendezvous": 0.035,
+      "drone-swap": 0.08
+     },
+     "M6A": {
+      "amr-corridors": 0.035,
+      "amr-crossing": 0.03,
+      "amr-rendezvous": 0.02,
+      "amr-swap": 0.055,
+      "drone-corridors": 0.05,
+      "drone-crossing": 0.095,
+      "drone-rendezvous": 0.03,
+      "drone-swap": 0.05
+     }
+    }
+   },
+   "pos": {
+    "M5A_vs_M5": {
+     "collided": {
+      "theta": -0.10875,
+      "lo90": -0.11853199351561022,
+      "hi90": -0.09918134198283166,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0,
+        "comp": 0.085,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0,
+        "comp": 0.025,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.0,
+        "comp": 0.665,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.005,
+        "comp": 0.02,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.0,
+        "comp": 0.01,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.005,
+        "comp": 0.005,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.005,
+        "comp": 0.075,
+        "n": 200
+       }
+      }
+     },
+     "P": {
+      "theta": 0.011872775106510414,
+      "lo90": 0.005630934453310863,
+      "hi90": 0.01870913770259463,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.38632044532274223,
+        "comp": 0.3863047788217148,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.7241280423375364,
+        "comp": 0.6994336645721175,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.36757044551310586,
+        "comp": 0.3664605863536376,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.7033525271152006,
+        "comp": 0.670974586843673,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.5889633522062441,
+        "comp": 0.5885139632908409,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.9086088106522152,
+        "comp": 0.9014442081279523,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.5951383884099709,
+        "comp": 0.5957202552595848,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.36304267100581583,
+        "comp": 0.333290438441226,
+        "n": 200
+       }
+      }
+     }
+    },
+    "M5C_vs_M5": {
+     "collided": {
+      "theta": -0.11,
+      "lo90": -0.11966669435976182,
+      "hi90": -0.10057568490184418,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0,
+        "comp": 0.085,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0,
+        "comp": 0.025,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.0,
+        "comp": 0.665,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.0,
+        "comp": 0.02,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.0,
+        "comp": 0.01,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.005,
+        "comp": 0.005,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.0,
+        "comp": 0.075,
+        "n": 200
+       }
+      }
+     },
+     "P": {
+      "theta": 0.03950068860125311,
+      "lo90": 0.03240474951433499,
+      "hi90": 0.047713272199478796,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.39008502788704974,
+        "comp": 0.3863047788217148,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.7222388306755642,
+        "comp": 0.6994336645721175,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.37114940904355753,
+        "comp": 0.3664605863536376,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.7065463923411537,
+        "comp": 0.670974586843673,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.5470537637664664,
+        "comp": 0.5885139632908409,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.9043230410487246,
+        "comp": 0.9014442081279523,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.5546848594478372,
+        "comp": 0.5957202552595848,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.6620666663104192,
+        "comp": 0.333290438441226,
+        "n": 200
+       }
+      }
+     }
+    },
+    "M5A_vs_M0": {
+     "collided": {
+      "theta": -0.49,
+      "lo90": -0.5052664188335113,
+      "hi90": -0.47461540393374213,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.0,
+        "comp": 0.905,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0,
+        "comp": 0.71,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0,
+        "comp": 0.87,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.0,
+        "comp": 0.055,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.005,
+        "comp": 0.72,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.0,
+        "comp": 0.17,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.005,
+        "comp": 0.475,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.005,
+        "comp": 0.03,
+        "n": 200
+       }
+      }
+     },
+     "P": {
+      "theta": 0.02982786813062699,
+      "lo90": 0.020811432155921135,
+      "hi90": 0.038281445151889096,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.38632044532274223,
+        "comp": 0.3001635186278412,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.7241280423375364,
+        "comp": 0.5215738369444748,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.36757044551310586,
+        "comp": 0.2680658605255049,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.7033525271152006,
+        "comp": 0.7111454905564074,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.5889633522062441,
+        "comp": 0.49074831783871287,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.9086088106522152,
+        "comp": 0.8794891908848236,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.5951383884099709,
+        "comp": 0.5066965309926296,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.36304267100581583,
+        "comp": 0.72061899114742,
+        "n": 200
+       }
+      }
+     }
+    },
+    "M5A_vs_M5C": {
+     "collided": {
+      "theta": 0.0012499999999999998,
+      "lo90": -0.000435947867748581,
+      "hi90": 0.0034214220062926026,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.005,
+        "comp": 0.0,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.0,
+        "comp": 0.0,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.005,
+        "comp": 0.005,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.005,
+        "comp": 0.0,
+        "n": 200
+       }
+      }
+     },
+     "P": {
+      "theta": -0.027627913494742695,
+      "lo90": -0.034769481185048794,
+      "hi90": -0.02136766615245172,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.38632044532274223,
+        "comp": 0.39008502788704974,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.7241280423375364,
+        "comp": 0.7222388306755642,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.36757044551310586,
+        "comp": 0.37114940904355753,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.7033525271152006,
+        "comp": 0.7065463923411537,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.5889633522062441,
+        "comp": 0.5470537637664664,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.9086088106522152,
+        "comp": 0.9043230410487246,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.5951383884099709,
+        "comp": 0.5546848594478372,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.36304267100581583,
+        "comp": 0.6620666663104192,
+        "n": 200
+       }
+      }
+     },
+     "stall_frac": {
+      "theta": -0.1577332283715831,
+      "lo90": -0.16140515817206844,
+      "hi90": -0.15411154899055252,
+      "per_cell": {
+       "amr-crossing": {
+        "test": 0.002101532258064466,
+        "comp": 0.019273185483870917,
+        "n": 200
+       },
+       "amr-swap": {
+        "test": 0.0025306854838709177,
+        "comp": 0.05469064516129027,
+        "n": 200
+       },
+       "amr-corridors": {
+        "test": 0.002248790322580599,
+        "comp": 0.0289025403225806,
+        "n": 200
+       },
+       "amr-rendezvous": {
+        "test": 0.3712600999999999,
+        "comp": 0.526109775,
+        "n": 200
+       },
+       "drone-crossing": {
+        "test": 0.0101766211606124,
+        "comp": 0.28436953125,
+        "n": 200
+       },
+       "drone-swap": {
+        "test": 0.0058625000000000005,
+        "comp": 0.1763621875,
+        "n": 200
+       },
+       "drone-corridors": {
+        "test": 0.014069669780927834,
+        "comp": 0.22161471768031785,
+        "n": 200
+       },
+       "drone-rendezvous": {
+        "test": 0.07884288141933879,
+        "comp": 0.437636025,
+        "n": 200
+       }
+      }
+     }
+    },
+    "collision_rate": {
+     "M0": {
+      "amr-corridors": 0.87,
+      "amr-crossing": 0.905,
+      "amr-rendezvous": 0.055,
+      "amr-swap": 0.71,
+      "drone-corridors": 0.475,
+      "drone-crossing": 0.72,
+      "drone-rendezvous": 0.03,
+      "drone-swap": 0.17
+     },
+     "M0C": {
+      "amr-corridors": 0.87,
+      "amr-crossing": 0.905,
+      "amr-rendezvous": 0.055,
+      "amr-swap": 0.71,
+      "drone-corridors": 0.475,
+      "drone-crossing": 0.72,
+      "drone-rendezvous": 0.03,
+      "drone-swap": 0.17
+     },
+     "M5": {
+      "amr-corridors": 0.025,
+      "amr-crossing": 0.0,
+      "amr-rendezvous": 0.665,
+      "amr-swap": 0.085,
+      "drone-corridors": 0.005,
+      "drone-crossing": 0.02,
+      "drone-rendezvous": 0.075,
+      "drone-swap": 0.01
+     },
+     "M5A": {
+      "amr-corridors": 0.0,
+      "amr-crossing": 0.0,
+      "amr-rendezvous": 0.0,
+      "amr-swap": 0.0,
+      "drone-corridors": 0.005,
+      "drone-crossing": 0.005,
+      "drone-rendezvous": 0.005,
+      "drone-swap": 0.0
+     },
+     "M5C": {
+      "amr-corridors": 0.0,
+      "amr-crossing": 0.0,
+      "amr-rendezvous": 0.0,
+      "amr-swap": 0.0,
+      "drone-corridors": 0.005,
+      "drone-crossing": 0.0,
+      "drone-rendezvous": 0.0,
+      "drone-swap": 0.0
+     },
+     "M5M6A": {
+      "amr-corridors": 0.005,
+      "amr-crossing": 0.01,
+      "amr-rendezvous": 0.0,
+      "amr-swap": 0.005,
+      "drone-corridors": 0.14,
+      "drone-crossing": 0.185,
+      "drone-rendezvous": 0.05,
+      "drone-swap": 0.045
+     },
+     "M6A": {
+      "amr-corridors": 0.005,
+      "amr-crossing": 0.005,
+      "amr-rendezvous": 0.0,
+      "amr-swap": 0.005,
+      "drone-corridors": 0.115,
+      "drone-crossing": 0.165,
+      "drone-rendezvous": 0.03,
+      "drone-swap": 0.015
+     }
+    }
+   }
+  }
+ }
+}

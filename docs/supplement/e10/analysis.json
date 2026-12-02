@@ -1,0 +1,359 @@
+{
+ "validity": {
+  "valid": true,
+  "problems": []
+ },
+ "verdict": "consistent",
+ "evaluation": {
+  "items": [
+   {
+    "group": "C1",
+    "item": "M5 collision rate (one-sided: the failure appears)",
+    "observed": 0.67,
+    "expected": ">= 0.57",
+    "passed": true,
+    "core": true,
+    "note": "",
+    "discriminating": true
+   },
+   {
+    "group": "C1",
+    "item": "M5A collision rate",
+    "observed": 0.0,
+    "expected": "<= 0.02",
+    "passed": true,
+    "core": true,
+    "note": "",
+    "discriminating": true
+   },
+   {
+    "group": "C1",
+    "item": "M5C collision rate",
+    "observed": 0.0,
+    "expected": "<= 0.02",
+    "passed": true,
+    "core": true,
+    "note": "",
+    "discriminating": true
+   },
+   {
+    "group": "S0",
+    "item": "baseline sanity: M0 collision rate (never changes the verdict)",
+    "observed": 0.04,
+    "expected": "<= 0.1",
+    "passed": true,
+    "core": false,
+    "note": "",
+    "discriminating": false
+   },
+   {
+    "group": "C2",
+    "item": "source amplification, median over collision runs [m]",
+    "observed": 2.060535430908203,
+    "expected": "in (1.6, 2.6) (orig 2.1)",
+    "passed": true,
+    "core": true,
+    "note": "near-definitional: descriptive, not evidence for the mechanism",
+    "discriminating": false
+   },
+   {
+    "group": "C2",
+    "item": "share of collision runs with amplification >= 1.0 m",
+    "observed": 1.0,
+    "expected": ">= 0.85 (orig 20/20)",
+    "passed": true,
+    "core": true,
+    "note": "near-definitional: descriptive, not evidence for the mechanism",
+    "discriminating": false
+   },
+   {
+    "group": "C3",
+    "item": "angle silent-partner at the pushed robot, median over collision segments [deg]",
+    "observed": 162.23581127886928,
+    "expected": ">= 135.0 (orig 163)",
+    "passed": true,
+    "core": true,
+    "note": "near-definitional: descriptive, not evidence for the mechanism",
+    "discriminating": false
+   },
+   {
+    "group": "C3",
+    "item": "share of collision segments with angle > 90 deg",
+    "observed": 0.9485294117647058,
+    "expected": ">= 0.75",
+    "passed": true,
+    "core": true,
+    "note": "near-definitional: descriptive, not evidence for the mechanism",
+    "discriminating": false
+   },
+   {
+    "group": "C4",
+    "item": "pushed robot unsolvable in the 0.5 s before contact (share of collision runs)",
+    "observed": 1.0,
+    "expected": ">= 0.9 (orig 20/20)",
+    "passed": true,
+    "core": true,
+    "note": "near-definitional: a violated d_safe row can only happen at an unsolvable tick",
+    "discriminating": false
+   },
+   {
+    "group": "C4",
+    "item": "same event, pushed robot unsolvable share: M5 / M5A / M5C / M0",
+    "observed": [
+     0.6469049694856146,
+     0.64,
+     0.6829268292682927,
+     0.0
+    ],
+    "expected": "M5, M5A, M5C >= 0.4 and within 0.2 of M5; M0 <= 0.1 (orig 0.61/0.63/0.63/0)",
+    "passed": true,
+    "core": true,
+    "note": "the discriminating part: unsolvable but no collision under the remedies",
+    "discriminating": true
+   },
+   {
+    "group": "C5",
+    "item": "collision share of segments by source max age: >=0.6 s / <0.5 s",
+    "observed": [
+     0.12536443148688048,
+     0.00544069640914037
+    ],
+    "expected": ">= 0.1 and <= 0.03 (orig 0.17 / 0.006)",
+    "passed": true,
+    "core": false,
+    "note": "cut points were chosen post hoc in the original",
+    "discriminating": true
+   },
+   {
+    "group": "C7",
+    "item": "silent robot still silent or ended <= 0.1 s before contact",
+    "observed": 0.9850746268656716,
+    "expected": ">= 0.85 (orig 52/53 segments)",
+    "passed": true,
+    "core": false,
+    "note": "",
+    "discriminating": false
+   },
+   {
+    "group": "C7",
+    "item": "pushed robot itself not silent",
+    "observed": 1.0,
+    "expected": ">= 0.85 (orig 0/53 segments silent; E10 counts runs)",
+    "passed": true,
+    "core": false,
+    "note": "",
+    "discriminating": false
+   },
+   {
+    "group": "C7",
+    "item": "command toward the partner: share > 0 / median [m/s]",
+    "observed": [
+     1.0,
+     1.3449368401720756
+    ],
+    "expected": ">= 0.9 and median in (0.8, 1.6) (orig 20/20, +1.22)",
+    "passed": true,
+    "core": false,
+    "note": "",
+    "discriminating": false
+   },
+   {
+    "group": "C7",
+    "item": "collision runs with a push episode on the colliding pair",
+    "observed": 1.0,
+    "expected": ">= 0.9",
+    "passed": true,
+    "core": false,
+    "note": "",
+    "discriminating": false
+   },
+   {
+    "group": "C6",
+    "item": "structural variants as predicted (weighted, M5A, rho1, norm, oneA, nodbl)",
+    "observed": 6,
+    "expected": "6 of 6",
+    "passed": true,
+    "core": true,
+    "note": "mismatches: none",
+    "discriminating": true
+   },
+   {
+    "group": "C6",
+    "item": "other variants as predicted",
+    "observed": 7,
+    "expected": ">= 6 of 7",
+    "passed": true,
+    "core": true,
+    "note": "mismatches: none",
+    "discriminating": true
+   },
+   {
+    "group": "C6",
+    "item": "cap ordering: largest decrease when the cap is loosened",
+    "observed": 0.01,
+    "expected": "<= 0.05",
+    "passed": true,
+    "core": true,
+    "note": "",
+    "discriminating": true
+   }
+  ],
+  "groups": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C4": true,
+   "C6": true
+  },
+  "verdict": "consistent",
+  "mechanism_informative": true,
+  "failed_secondary": [],
+  "mismatched_variants": [],
+  "discriminating_groups": [
+   "C1 (M5, M5A, M5C)",
+   "C4 (same event)",
+   "C6"
+  ]
+ },
+ "summary": {
+  "n_m5_runs": 100,
+  "n_collision_runs": 67,
+  "push_episode_share": 1.0,
+  "pusher_infeasible_share": 1.0,
+  "pusher_infeasible_frac_median": 1.0,
+  "n_with_episode": 67,
+  "src_excess_median": 2.060535430908203,
+  "src_excess_range": [
+   1.6084790229797363,
+   3.8477752208709717
+  ],
+  "src_excess_ge1_share": 1.0,
+  "dom_excess_median": 2.049609661102295,
+  "u_close_median": 1.3449368401720756,
+  "u_close_pos_share": 1.0,
+  "pushed_not_silent_share": 1.0,
+  "silent_share": 0.9850746268656716,
+  "silent_ongoing_share": 0.746268656716418,
+  "push_viol_median": 3.6384994983673096,
+  "n_segments": 2224,
+  "n_collision_segments": 136,
+  "angle_median": 162.23581127886928,
+  "angle_share_gt90": 0.9485294117647058,
+  "dose": {
+   "n_hi": 1029,
+   "n_lo": 919,
+   "share_hi": 0.12536443148688048,
+   "share_lo": 0.00544069640914037
+  },
+  "pushed_silent_collision_segments": 0,
+  "same_event": {
+   "M0": {
+    "n": 100,
+    "infeasible_frac_median": 0.0,
+    "depth_median": 1.3000006079673767,
+    "depth_min": 1.2999999523162842,
+    "below_contact": 0,
+    "max_A_median": 0.7857236862182617,
+    "max_viol_base_median": 0.0
+   },
+   "M5": {
+    "n": 100,
+    "infeasible_frac_median": 0.6469049694856146,
+    "depth_median": 1.0265445709228516,
+    "depth_min": 0.800939679145813,
+    "below_contact": 67,
+    "max_A_median": 0.7857236862182617,
+    "max_viol_base_median": 3.516257643699646
+   },
+   "M5A": {
+    "n": 100,
+    "infeasible_frac_median": 0.64,
+    "depth_median": 1.359144926071167,
+    "depth_min": 1.3130892515182495,
+    "below_contact": 0,
+    "max_A_median": 0.7857236862182617,
+    "max_viol_base_median": 2.4424906541753444e-15
+   },
+   "M5C": {
+    "n": 100,
+    "infeasible_frac_median": 0.6829268292682927,
+    "depth_median": 1.3823694586753845,
+    "depth_min": 1.3750056028366089,
+    "below_contact": 0,
+    "max_A_median": 0.7857236862182617,
+    "max_viol_base_median": 0.0
+   }
+  }
+ },
+ "drone_summary": {
+  "n_m5_runs": 100,
+  "n_collision_runs": 10,
+  "push_episode_share": 1.0,
+  "pusher_infeasible_share": 1.0,
+  "pusher_infeasible_frac_median": 0.8400000000000001,
+  "n_with_episode": 10,
+  "src_excess_median": 1.1108802258968353,
+  "src_excess_range": [
+   0.668154776096344,
+   3.0412673950195312
+  ],
+  "src_excess_ge1_share": 0.5,
+  "dom_excess_median": 1.1108802258968353,
+  "u_close_median": 2.934220954615501,
+  "u_close_pos_share": 1.0,
+  "pushed_not_silent_share": 1.0,
+  "silent_share": 1.0,
+  "silent_ongoing_share": 0.8,
+  "push_viol_median": 1.8141207098960876,
+  "n_segments": 7681,
+  "n_collision_segments": 21,
+  "angle_median": 139.68073952348507,
+  "angle_share_gt90": 0.7142857142857143,
+  "dose": {
+   "n_hi": 27,
+   "n_lo": 7512,
+   "share_hi": 0.0,
+   "share_lo": 0.0026624068157614484
+  },
+  "pushed_silent_collision_segments": 0,
+  "same_event": {
+   "M0": {
+    "n": 100,
+    "infeasible_frac_median": 0.0,
+    "depth_median": 0.30000001192092896,
+    "depth_min": 0.29870834946632385,
+    "below_contact": 100,
+    "max_A_median": 0.5129316449165344,
+    "max_viol_base_median": 0.0
+   },
+   "M5": {
+    "n": 100,
+    "infeasible_frac_median": 0.5585071707953064,
+    "depth_median": 0.1964806690812111,
+    "depth_min": 0.04031955823302269,
+    "below_contact": 100,
+    "max_A_median": 0.3712552934885025,
+    "max_viol_base_median": 1.799623727798462
+   },
+   "M5A": {
+    "n": 100,
+    "infeasible_frac_median": 0.45614035087719296,
+    "depth_median": 0.36980947852134705,
+    "depth_min": 0.319694459438324,
+    "below_contact": 98,
+    "max_A_median": 0.41252997517585754,
+    "max_viol_base_median": 0.0
+   },
+   "M5C": {
+    "n": 100,
+    "infeasible_frac_median": 0.7320574162679425,
+    "depth_median": 0.3919738084077835,
+    "depth_min": 0.35998424887657166,
+    "below_contact": 100,
+    "max_A_median": 0.5129316449165344,
+    "max_viol_base_median": 0.0
+   }
+  },
+  "note": "descriptive only; push threshold scaled by d_safe*v_max, dose bins 0.5/0.6 s NOT converted to the drone's T_c (a_max 0.04 s): do not quote against the warehouse numbers"
+ }
+}

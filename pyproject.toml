@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mrdc"
+version = "0.1.0"
+description = "Multi-robot distributed control: consensus, formation, coverage, CBF, and a communication-channel testbed"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib", "qpsolvers", "osqp", "quadprog", "pillow"]
+
+[project.optional-dependencies]
+# pandas and scikit-learn are only used by experiments/ and tests/, not by the core package.
+dev = ["pytest", "pandas", "scikit-learn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Some environments have a system-wide pytest plugin with broken metadata; disable the one that crashes.
+addopts = "-p no:metadata"

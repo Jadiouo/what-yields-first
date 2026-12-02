@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>mrdc_ros</name>
+  <version>0.1.0</version>
+  <description>Thin ROS 2 wrapper around the mrdc Controller (robot_node, world_node, run launcher). No control logic lives here.</description>
+  <maintainer email="haoting.ho@outlook.com">Hao-Ting Ho</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

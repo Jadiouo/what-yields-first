@@ -1,0 +1,49 @@
+{
+ "kappa": 0.8,
+ "kappa_order": [
+  0.8,
+  0.9,
+  1.0
+ ],
+ "note": "Part G uses this kappa",
+ "pilot": {
+  "0.8": {
+   "amr": {
+    "below_083": 0.0,
+    "crowded_end": 1.0,
+    "n": 30
+   },
+   "drone": {
+    "below_083": 0.1,
+    "crowded_end": 1.0,
+    "n": 30
+   }
+  }
+ },
+ "provenance": {
+  "analysis_sha": "cb8dbec1510f87a359b8795adb32bdebbafd109722a221d1acc40d00cd0d96d2",
+  "code_dirty": false,
+  "code_sha": "33b4dcc02c437a06f3b9b63a581b40b705026e184489e65be800d7d3f7685183",
+  "frozen_sha": "no-frozen-file",
+  "git": "e5-analysis-frozen-46-g3e3d0f5",
+  "git_head": "3e3d0f5f55d36137bed68eaa3f237aecd9e66b2a",
+  "numpy": "2.4.6",
+  "plan_sha": "d317bbaa1211d8fb5cc9537599179ed730ea7d69bec990da2104bce4ca1ec560",
+  "python": "3.12.3",
+  "qpsolvers": "4.13.0",
+  "quadprog": "0.1.13",
+  "scipy": "1.17.1",
+  "solver": "quadprog"
+ },
+ "rule": {
+  "arm": "M0 only",
+  "below_max": 0.35,
+  "crowded_end": "pairs within 1.2 d_safe at the end >= N/2",
+  "crowded_min": 0.8,
+  "scenario": "lattice N=10"
+ },
+ "seeds": [
+  97000,
+  97029
+ ]
+}

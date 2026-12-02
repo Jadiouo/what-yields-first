@@ -1,0 +1,162 @@
+{
+ "spec": "docs/e6-registration.md",
+ "tags_note": "commit of this file + registration precedes any decision data; tag e6-frozen is set by the author",
+ "arms": {
+  "M0": {
+   "margin": "M0",
+   "fallback": "slack (E5 code path, unmodified SafetyFilter)"
+  },
+  "M0C": {
+   "margin": "M0",
+   "fallback": "stop"
+  },
+  "M5": {
+   "margin": "M5",
+   "fallback": "slack (E5 code path, unmodified SafetyFilter)"
+  },
+  "M5A": {
+   "margin": "M5",
+   "fallback": "layered"
+  },
+  "M5C": {
+   "margin": "M5",
+   "fallback": "stop"
+  },
+  "M6A": {
+   "margin": "M6",
+   "fallback": "layered"
+  },
+  "M5M6A": {
+   "margin": "M5+M6",
+   "fallback": "layered"
+  }
+ },
+ "cells": [
+  "amr-crossing",
+  "amr-swap",
+  "amr-corridors",
+  "amr-rendezvous",
+  "drone-crossing",
+  "drone-swap",
+  "drone-corridors",
+  "drone-rendezvous"
+ ],
+ "cells_rendezvous": [
+  "amr-rendezvous",
+  "drone-rendezvous"
+ ],
+ "cells_other": [
+  "amr-crossing",
+  "amr-swap",
+  "amr-corridors",
+  "drone-crossing",
+  "drone-swap",
+  "drone-corridors"
+ ],
+ "scenario_source": "experiments/e5_run.py S2 (cells, parameters, channel make_s2_channel main variant): unchanged",
+ "seeds": {
+  "decision": [
+   93000,
+   93999
+  ],
+  "decision_per_cell": 1000,
+  "sensitivity": [
+   94000,
+   94199
+  ],
+  "sensitivity_per_cell": 200,
+  "sensitivity_variants": [
+   "dur1000",
+   "pos"
+  ],
+  "pilot": [
+   90150,
+   90199
+  ],
+  "pilot_per_cell_max": 10,
+  "pilot_used_for_decision": false
+ },
+ "endpoint": "collided (E5 S2 definition: min centre distance < 2 r_body)",
+ "bootstrap": {
+  "B": 100000,
+  "seed": 20261024,
+  "method": "paired studentized, resample seeds within cell, equal cell weights (e5_analyze.boot)"
+ },
+ "holm": {
+  "alpha": 0.05,
+  "m": 6,
+  "items": [
+   "H1a",
+   "H1b",
+   "H2a",
+   "H2b",
+   "H3a",
+   "H3b"
+  ]
+ },
+ "non_inferiority_margin": 0.01,
+ "progress_guard": {
+  "statistic": "pooled paired P(test) - P(M0) on seeds where neither arm collided, equal-weight over cells with >= 50 such seeds",
+  "lower95_min": -0.05,
+  "min_seeds_per_cell": 50,
+  "applies_to": [
+   "M5A",
+   "M5C"
+  ],
+  "per_cell_reported": true,
+  "all_seed_version": "descriptive only",
+  "wording_if_H3_passes_but_guard_fails": "以進度換得"
+ },
+ "stall_threshold_vmax_fraction": 0.05,
+ "invariance_check": {
+  "arms": [
+   "M0",
+   "M5"
+  ],
+  "reference": "results/e5/s2_runs.csv",
+  "seeds": [
+   80000,
+   80500,
+   81499
+  ],
+  "cells": "all 8",
+  "columns_excluded": [
+   "wall_s",
+   "git"
+  ],
+  "tolerance": "exact",
+  "sets": [
+   {
+    "csv": "results/e5/s2_runs.csv",
+    "variant": "main",
+    "seeds": [
+     80000,
+     80500,
+     81499
+    ]
+   },
+   {
+    "csv": "results/e5/s2sens_runs.csv",
+    "variant": "dur1000",
+    "seeds": [
+     82000
+    ]
+   },
+   {
+    "csv": "results/e5/s2sens_runs.csv",
+    "variant": "pos",
+    "seeds": [
+     82199
+    ]
+   }
+  ]
+ },
+ "code_frozen_paths": [
+  "src/ (all)",
+  "experiments/e1_run.py",
+  "experiments/e5_*.py",
+  "experiments/e6_*.py except e6_explore.py"
+ ],
+ "hardware_rule": "results do not depend on the machine; cross-machine sampled bitwise comparison before running",
+ "code_frozen_since_tag": "e6-frozen"
+}
